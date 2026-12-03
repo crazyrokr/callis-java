@@ -3,7 +3,7 @@
 jackson = "2.23.0"
 picocli = "4.7.7"
 mavenArtifact = "3.10.2"
-sootup = "3.0.1"
+sootup = "4.0.0"
 spock = "2.5-groovy-6.0"
 groovy = "6.0.0"
 checkstyle = "14.4.0"
